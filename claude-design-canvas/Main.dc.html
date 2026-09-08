@@ -1,0 +1,207 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500&family=Instrument+Serif:ital@0;1&family=Geist+Mono:wght@400&display=swap">
+  <style>
+    :root{font-size:15.25px;}
+    body{margin:0;background:#fafaf9;color:#0d1016;font-family:"Schibsted Grotesk","Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased;}
+    a{color:#0d1016;text-decoration:none;} a:hover{color:#005032;}
+    .btn{display:inline-flex;align-items:center;gap:10px;height:30px;padding:5px 5px 5px 15px;border-radius:99px;font-size:.88rem;line-height:1;transition:width .5s cubic-bezier(.625,.05,0,1);}
+    .btn .dot{width:20px;height:20px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;}
+    .h1{font-size:3.75rem;line-height:105%;letter-spacing:-.04em;font-weight:400;margin:0;}
+    .h2{font-size:2.75rem;line-height:105%;letter-spacing:-.03em;font-weight:400;margin:0;}
+    .h3{font-size:2.25rem;line-height:120%;letter-spacing:-.02em;font-weight:400;margin:0;}
+    .h4{font-size:1.5rem;line-height:120%;letter-spacing:-.01em;font-weight:400;margin:0;}
+    .body{font-size:1rem;line-height:140%;color:#68655e;margin:0;}
+    .small{font-size:.88rem;line-height:140%;color:#68655e;margin:0;}
+    .cap{font-size:12px;line-height:140%;color:#68655e;margin:0;}
+    .stat{font-size:6rem;font-weight:300;line-height:100%;letter-spacing:-.03em;margin:0;}
+    .label{font-family:"Geist Mono",ui-monospace,monospace;font-size:11px;color:#8f8d8a;letter-spacing:.02em;}
+    .reveal{animation:reveal .4s cubic-bezier(.12,.23,.5,1) both;}
+    @keyframes reveal{from{opacity:.001}to{opacity:1}}
+    .sw{display:flex;flex-direction:column;gap:8px;}
+    .sw i{display:block;height:64px;border-radius:5px;border:1px solid #e6e6e6;}
+  </style>
+</helmet>
+<div style="width:1440px;padding:60px 24px 90px;box-sizing:border-box;display:flex;flex-direction:column;gap:90px;background:#fafaf9;">
+
+  <!-- Header -->
+  <div style="display:flex;flex-direction:column;gap:24px;">
+    <span class="label">Design system · v1 · structure derived from an editorial legal-tech reference (Sept 2026)</span>
+    <h1 class="h1" style="max-width:900px;">Editorial legal-tech system</h1>
+    <p class="body" style="max-width:560px;">Paper-white warm neutrals, one forest accent, regular-weight tight-tracked grotesque headlines, hairline structure instead of shadows, and restrained opacity-only motion. Swap the accent, fonts and wordmark; keep everything else.</p>
+  </div>
+
+  <!-- Color -->
+  <div style="display:flex;flex-direction:column;gap:30px;">
+    <div style="display:flex;justify-content:space-between;align-items:flex-end;border-bottom:1px solid #e6e6e6;padding-bottom:15px;">
+      <h2 class="h3">Color</h2><span class="label">01</span>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(8, minmax(0, 1fr));gap:15px;">
+      <div class="sw"><i style="background:#0d1016;"></i><span class="cap">ink #0d1016</span></div>
+      <div class="sw"><i style="background:#68655e;"></i><span class="cap">text-muted #68655e</span></div>
+      <div class="sw"><i style="background:#8f8d8a;"></i><span class="cap">text-faint #8f8d8a</span></div>
+      <div class="sw"><i style="background:#d0cdc8;"></i><span class="cap">stone-300 #d0cdc8</span></div>
+      <div class="sw"><i style="background:#e6e6e6;"></i><span class="cap">stone-100 #e6e6e6</span></div>
+      <div class="sw"><i style="background:#ecece7;"></i><span class="cap">sand-200 #ecece7</span></div>
+      <div class="sw"><i style="background:#fafaf9;"></i><span class="cap">paper #fafaf9</span></div>
+      <div class="sw"><i style="background:#fefefc;"></i><span class="cap">paper-bright #fefefc</span></div>
+      <div class="sw"><i style="background:#005032;"></i><span class="cap">brand #005032</span></div>
+      <div class="sw"><i style="background:#003d26;"></i><span class="cap">brand-deep #003d26</span></div>
+      <div class="sw"><i style="background:#00301e;"></i><span class="cap">brand-deepest #00301e</span></div>
+      <div class="sw"><i style="background:#a1c699;"></i><span class="cap">brand-tint #a1c699</span></div>
+      <div class="sw"><i style="background:#d0f289;"></i><span class="cap">lime #d0f289</span></div>
+      <div class="sw"><i style="background:#1c221c;"></i><span class="cap">dark-section #1c221c</span></div>
+      <div class="sw"><i style="background:#e68846;"></i><span class="cap">accent-orange #e68846</span></div>
+      <div class="sw"><i style="background:#bdd4f0;"></i><span class="cap">accent-sky #bdd4f0</span></div>
+    </div>
+    <p class="small" style="max-width:640px;">Brand green appears only on the primary button, the CTA card and the footer wordmark end-state. Backgrounds change at most twice per page: one sand band, one dark band.</p>
+  </div>
+
+  <!-- Type -->
+  <div style="display:flex;flex-direction:column;gap:30px;">
+    <div style="display:flex;justify-content:space-between;align-items:flex-end;border-bottom:1px solid #e6e6e6;padding-bottom:15px;">
+      <h2 class="h3">Type</h2><span class="label">02 · root = clamp(13.7px, 10px + .35vw, 16px)</span>
+    </div>
+    <div style="display:grid;grid-template-columns:200px minmax(0,1fr);gap:30px 60px;align-items:baseline;">
+      <span class="label">display · 3.75rem / 105% / −.04em</span><p class="h1">Work, without limits.</p>
+      <span class="label">h2 · 2.75rem / 105% / −.03em</span><p class="h2">Every team. Every practice.</p>
+      <span class="label">h3 · 2.25rem / 120% / −.02em</span><p class="h3">Measuring the impact of a new system</p>
+      <span class="label">h4 / lead · 1.5rem / 120% / −.01em</span><p class="h4">The industry is undergoing its most significant transformation in a generation.</p>
+      <span class="label">body · 1rem / 140% · muted</span><p class="body" style="max-width:520px;">Body copy is warm grey, never black. Paragraphs under a headline run four lines and stay under ~55 characters per line.</p>
+      <span class="label">small · .88rem · nav, buttons</span><p class="small">Product &nbsp; Solutions &nbsp; Security &nbsp; Customers &nbsp; Company</p>
+      <span class="label">caption · 12px · eyebrows</span><p class="cap">Trusted by</p>
+      <span class="label">stat · 6rem / 100% · weight 300</span><p class="stat">68%</p>
+      <span class="label">editorial italic · Instrument Serif</span><p class="h2" style="font-family:'Instrument Serif',Georgia,serif;font-style:italic;letter-spacing:-.01em;">precision, at scale</p>
+    </div>
+  </div>
+
+  <!-- Buttons + chips -->
+  <div style="display:flex;flex-direction:column;gap:30px;">
+    <div style="display:flex;justify-content:space-between;align-items:flex-end;border-bottom:1px solid #e6e6e6;padding-bottom:15px;">
+      <h2 class="h3">Buttons, chips, indicators</h2><span class="label">03 · all controls 30px tall, 99px radius</span>
+    </div>
+    <div style="display:flex;gap:30px;align-items:center;flex-wrap:wrap;">
+      <a class="btn" href="#" style="background:#005032;color:#fff;">Book a demo<span class="dot" style="background:#fff;"><svg width="10" height="10" viewBox="0 0 10 10" fill="none" stroke="#005032" stroke-width="1.4"><path d="M1 5h8M5.5 1.5 9 5l-3.5 3.5"/></svg></span></a>
+      <a class="btn" href="#" style="background:#e6e6e6;color:#0d1016;">Explore the platform<span class="dot" style="background:transparent;"><svg width="10" height="10" viewBox="0 0 10 10" fill="none" stroke="#0d1016" stroke-width="1.4"><path d="M1 5h8M5.5 1.5 9 5l-3.5 3.5"/></svg></span></a>
+      <a href="#" style="font-size:.88rem;padding:10px 15px;">Log in</a>
+      <div style="display:flex;align-items:center;gap:6px;height:16px;padding:0 8px;border-radius:99px;background:#e6e6e6;">
+        <i style="width:4px;height:4px;border-radius:50%;background:#b5b3ae;"></i><i style="width:4px;height:4px;border-radius:50%;background:#b5b3ae;"></i><i style="width:22px;height:4px;border-radius:99px;background:#0d1016;"></i><i style="width:4px;height:4px;border-radius:50%;background:#b5b3ae;"></i><i style="width:4px;height:4px;border-radius:50%;background:#b5b3ae;"></i>
+      </div>
+      <a href="#" style="display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:50%;border:1px solid #d0cdc8;"><svg width="10" height="10" viewBox="0 0 10 10" fill="none" stroke="#0d1016" stroke-width="1.2"><path d="M1 5h8M5.5 1.5 9 5l-3.5 3.5"/></svg></a>
+    </div>
+    <div style="display:flex;gap:30px;align-items:flex-start;padding:30px;background:#1c221c;border-radius:5px;">
+      <div style="display:flex;flex-direction:column;gap:10px;">
+        <div style="display:flex;align-items:center;gap:10px;padding:10px 15px;border-radius:99px;background:rgba(255,255,255,.25);color:#fff;font-size:.88rem;">Large language models<span style="width:20px;height:20px;border-radius:50%;background:rgba(255,255,255,.3);display:inline-flex;align-items:center;justify-content:center;font-size:12px;">+</span></div>
+        <div style="display:flex;flex-direction:column;gap:10px;padding:20px 25px;border-radius:15px;background:rgba(255,255,255,.25);color:#fff;max-width:440px;">
+          <span class="cap" style="color:rgba(255,255,255,.7);">Agentic harness</span>
+          <p style="margin:0;font-size:1rem;line-height:140%;">The active pill expands into a card as scroll progress passes its threshold; width and height ease with cubic-bezier(.625,.05,0,1) over .5s.</p>
+        </div>
+        <div style="display:flex;align-items:center;gap:10px;padding:10px 15px;border-radius:99px;background:rgba(255,255,255,.25);color:#fff;font-size:.88rem;">Data &amp; integrations<span style="width:20px;height:20px;border-radius:50%;background:rgba(255,255,255,.3);display:inline-flex;align-items:center;justify-content:center;font-size:12px;">+</span></div>
+      </div>
+      <div style="display:flex;flex-direction:column;gap:15px;color:#fff;max-width:420px;">
+        <span class="label" style="color:#8f8d8a;">glass pill on dark · rgba(255,255,255,.25)</span>
+        <p style="margin:0;font-size:.88rem;line-height:140%;color:rgba(255,255,255,.7);">Used for chips over video, the pinned accordion, and the carousel slide labels. Never a solid fill on media.</p>
+        <a class="btn" href="#" style="background:#e6e6e6;color:#0d1016;align-self:flex-start;">Book a demo<span class="dot"><svg width="10" height="10" viewBox="0 0 10 10" fill="none" stroke="#0d1016" stroke-width="1.4"><path d="M1 5h8M5.5 1.5 9 5l-3.5 3.5"/></svg></span></a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <div style="display:flex;flex-direction:column;gap:30px;">
+    <div style="display:flex;justify-content:space-between;align-items:flex-end;border-bottom:1px solid #e6e6e6;padding-bottom:15px;">
+      <h2 class="h3">Navigation</h2><span class="label">04 · fixed 72px · transparent over hero, paper once scrolled</span>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:15px;">
+      <div style="height:72px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:0 24px;background:linear-gradient(180deg,#3a3a30,#6b6656);color:#fff;border-radius:5px;">
+        <div style="display:flex;gap:30px;font-size:.88rem;"><span>Product</span><span>Solutions</span><span>Security</span><span>Customers</span><span>Company</span></div>
+        <div style="font-family:'Instrument Serif',Georgia,serif;font-size:1.35rem;letter-spacing:.12em;">WORDMARK</div>
+        <div style="display:flex;justify-content:flex-end;align-items:center;gap:30px;font-size:.88rem;"><span>Log in</span><a class="btn" href="#" style="background:#005032;color:#fff;">Book a demo<span class="dot" style="background:#fff;"><svg width="10" height="10" viewBox="0 0 10 10" fill="none" stroke="#005032" stroke-width="1.4"><path d="M1 5h8M5.5 1.5 9 5l-3.5 3.5"/></svg></span></a></div>
+      </div>
+      <div style="position:relative;height:72px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:0 24px;background:#fafaf9;border:1px solid #e6e6e6;border-radius:5px;">
+        <div style="display:flex;gap:15px;align-items:center;font-size:.88rem;"><span style="padding:9px 15px;border-radius:99px;background:#ecece7;">Product</span><span style="padding:9px 15px;">Solutions</span><span style="padding:9px 15px;">Security</span><span style="padding:9px 15px;">Customers</span><span style="padding:9px 15px;">Company</span></div>
+        <div style="font-family:'Instrument Serif',Georgia,serif;font-size:1.35rem;letter-spacing:.12em;">WORDMARK</div>
+        <div style="display:flex;justify-content:flex-end;align-items:center;gap:30px;font-size:.88rem;"><span>Log in</span><a class="btn" href="#" style="background:#005032;color:#fff;">Book a demo<span class="dot" style="background:#fff;"><svg width="10" height="10" viewBox="0 0 10 10" fill="none" stroke="#005032" stroke-width="1.4"><path d="M1 5h8M5.5 1.5 9 5l-3.5 3.5"/></svg></span></a></div>
+        <div style="position:absolute;left:24px;top:64px;width:260px;padding:15px 0;border-radius:15px;background:rgba(40,40,40,.85);color:#fff;display:flex;flex-direction:column;gap:0;">
+          <div style="display:grid;grid-template-columns:repeat(2, minmax(0, 1fr));gap:15px 10px;padding:0 15px 15px;font-size:12px;"><span>Platform</span><span>Review</span><span>Word add-in</span><span>Workflows</span><span>Editor</span><span>Research</span></div>
+          <div style="height:1px;background:rgba(255,255,255,.15);"></div>
+          <div style="display:flex;flex-direction:column;gap:12px;padding:15px 15px 0;font-size:12px;"><span style="font-size:10px;color:rgba(255,255,255,.55);">New</span><span>Monitors</span><span>Agent</span></div>
+        </div>
+      </div>
+      <div style="height:140px;"></div>
+      <p class="small" style="max-width:640px;">Dropdown: rgba(0,0,0,.4) + backdrop-filter blur(20px), 15px radius, two-column 12px links, hairline divider, then a "New" group. Anchored under the item, never full-width. Hovered item gets a soft pill.</p>
+    </div>
+  </div>
+
+  <!-- Cards -->
+  <div style="display:flex;flex-direction:column;gap:30px;">
+    <div style="display:flex;justify-content:space-between;align-items:flex-end;border-bottom:1px solid #e6e6e6;padding-bottom:15px;">
+      <h2 class="h3">Cards and stats</h2><span class="label">05 · no shadows, hairlines only</span>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(4, minmax(0, 1fr));gap:30px;">
+      <div style="display:flex;flex-direction:column;gap:15px;"><div style="aspect-ratio:4/5;border-radius:5px;background:linear-gradient(160deg,#e9e8e3,#cfcdc6);"></div><p class="h4" style="font-size:1.05rem;">Platform</p><p class="small">Image 4:5, 5px radius, title, muted body. No border, no shadow.</p></div>
+      <div style="display:flex;flex-direction:column;gap:15px;"><div style="aspect-ratio:4/5;border-radius:5px;background:linear-gradient(160deg,#e3e6ea,#bdd4f0);"></div><p class="h4" style="font-size:1.05rem;">Agent</p><p class="small">Cards sit in a 4-up grid with 30px gaps on desktop, 2-up on tablet.</p></div>
+      <div style="display:flex;flex-direction:column;gap:15px;"><div style="position:relative;aspect-ratio:4/5;border-radius:2px;background:linear-gradient(160deg,#d9d6cf,#8f8d8a);"><span style="position:absolute;left:12px;top:12px;padding:4px 10px;border-radius:99px;background:rgba(255,255,255,.25);color:#fff;font-size:11px;">Client name</span></div><p style="margin:0;font-family:'Playfair Display',Georgia,serif;font-size:2rem;line-height:.6;color:#0d1016;">”</p><p class="h4" style="font-size:1.15rem;">A quote in 1.15–1.5rem ink, three lines max.</p><p class="small" style="color:#0d1016;">Name</p><p class="small" style="margin-top:-10px;">Role at company</p></div>
+      <div style="display:flex;flex-direction:column;gap:0;">
+        <div style="border-top:1px solid #d0cdc8;padding:20px 0 30px;display:flex;justify-content:space-between;gap:15px;"><p class="stat" style="font-size:4rem;">68%</p><p class="cap" style="max-width:120px;">reported measurable gains</p></div>
+        <div style="border-top:1px solid #d0cdc8;padding:20px 0 30px;display:flex;justify-content:space-between;gap:15px;"><p class="stat" style="font-size:4rem;">4.2hrs</p><p class="cap" style="max-width:120px;">saved weekly per person</p></div>
+      </div>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(5, minmax(0, 1fr));background:#1c221c;color:#fff;border:1px solid rgba(255,255,255,.12);">
+      <div style="padding:30px;border-right:1px solid rgba(255,255,255,.12);display:flex;flex-direction:column;gap:6px;min-height:200px;"><span style="font-size:.88rem;">ISO 27001</span><span style="font-size:12px;line-height:140%;color:rgba(255,255,255,.7);">Hairline cell. Title small, body 12px, outline badge at the bottom.</span><span style="margin-top:auto;width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.6);"></span></div>
+      <div style="padding:30px;border-right:1px solid rgba(255,255,255,.12);display:flex;flex-direction:column;gap:6px;"><span style="font-size:.88rem;">SOC 2</span><span style="font-size:12px;line-height:140%;color:rgba(255,255,255,.7);">Cells share borders like a table, they do not float.</span><span style="margin-top:auto;width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.6);"></span></div>
+      <div style="padding:30px;border-right:1px solid rgba(255,255,255,.12);display:flex;flex-direction:column;gap:6px;"><span style="font-size:.88rem;">GDPR</span><span style="font-size:12px;line-height:140%;color:rgba(255,255,255,.7);">Background #1c221c, never pure black.</span><span style="margin-top:auto;width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.6);"></span></div>
+      <div style="padding:30px;border-right:1px solid rgba(255,255,255,.12);display:flex;flex-direction:column;gap:6px;"><span style="font-size:.88rem;">HIPAA</span><span style="font-size:12px;line-height:140%;color:rgba(255,255,255,.7);">Hairline rgba(255,255,255,.12).</span><span style="margin-top:auto;width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.6);"></span></div>
+      <div style="padding:30px;display:flex;flex-direction:column;gap:6px;"><span style="font-size:.88rem;">ISO 42001</span><span style="font-size:12px;line-height:140%;color:rgba(255,255,255,.7);">Five-up on desktop, stacks on phone.</span><span style="margin-top:auto;width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.6);"></span></div>
+    </div>
+  </div>
+
+  <!-- Motion -->
+  <div style="display:flex;flex-direction:column;gap:30px;">
+    <div style="display:flex;justify-content:space-between;align-items:flex-end;border-bottom:1px solid #e6e6e6;padding-bottom:15px;">
+      <h2 class="h3">Motion</h2><span class="label">06 · opacity only, no translate</span>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(3, minmax(0, 1fr));gap:30px;">
+      <div style="display:flex;flex-direction:column;gap:10px;padding:30px;border:1px solid #e6e6e6;border-radius:5px;"><span class="label">reveal</span><p class="h4" style="font-size:1.15rem;">opacity .001 → 1</p><p class="small">.4–.5s · cubic-bezier(.12,.23,.5,1) · sibling delays .25 / .3 / .4 / .5s · hero .6s linear, delay .2s. Fires once on enter.</p></div>
+      <div style="display:flex;flex-direction:column;gap:10px;padding:30px;border:1px solid #e6e6e6;border-radius:5px;"><span class="label">expand</span><p class="h4" style="font-size:1.15rem;">width / height</p><p class="small">.5s · cubic-bezier(.625,.05,0,1). Buttons widen on hover instead of recoloring; accordion pills grow into cards.</p></div>
+      <div style="display:flex;flex-direction:column;gap:10px;padding:30px;border:1px solid #e6e6e6;border-radius:5px;"><span class="label">scroll</span><p class="h4" style="font-size:1.15rem;">pinned stage</p><p class="small">300vh track, sticky 100vh stage. Progress 0–1 drives accordion + segmented bar. Lenis smooth scroll. Numerals count up; footer wordmark fills sage → forest.</p></div>
+    </div>
+    <div style="display:flex;gap:30px;align-items:center;">
+      <span class="reveal" style="animation-delay:.2s;padding:10px 15px;border-radius:99px;background:#e6e6e6;font-size:.88rem;">delay .2</span>
+      <span class="reveal" style="animation-delay:.3s;padding:10px 15px;border-radius:99px;background:#e6e6e6;font-size:.88rem;">delay .3</span>
+      <span class="reveal" style="animation-delay:.4s;padding:10px 15px;border-radius:99px;background:#e6e6e6;font-size:.88rem;">delay .4</span>
+      <span class="reveal" style="animation-delay:.5s;padding:10px 15px;border-radius:99px;background:#e6e6e6;font-size:.88rem;">delay .5</span>
+    </div>
+  </div>
+
+  <!-- Spacing + layout -->
+  <div style="display:flex;flex-direction:column;gap:30px;">
+    <div style="display:flex;justify-content:space-between;align-items:flex-end;border-bottom:1px solid #e6e6e6;padding-bottom:15px;">
+      <h2 class="h3">Spacing and layout</h2><span class="label">07 · container min(100vw − 48px, 1680px) · 12 col · 15px gap</span>
+    </div>
+    <div style="display:flex;gap:15px;align-items:flex-end;">
+      <div style="display:flex;flex-direction:column;gap:6px;align-items:center;"><i style="display:block;width:5px;height:5px;background:#005032;"></i><span class="cap">5</span></div>
+      <div style="display:flex;flex-direction:column;gap:6px;align-items:center;"><i style="display:block;width:10px;height:10px;background:#005032;"></i><span class="cap">10</span></div>
+      <div style="display:flex;flex-direction:column;gap:6px;align-items:center;"><i style="display:block;width:15px;height:15px;background:#005032;"></i><span class="cap">15</span></div>
+      <div style="display:flex;flex-direction:column;gap:6px;align-items:center;"><i style="display:block;width:24px;height:24px;background:#005032;"></i><span class="cap">24</span></div>
+      <div style="display:flex;flex-direction:column;gap:6px;align-items:center;"><i style="display:block;width:30px;height:30px;background:#005032;"></i><span class="cap">30</span></div>
+      <div style="display:flex;flex-direction:column;gap:6px;align-items:center;"><i style="display:block;width:60px;height:60px;background:#005032;"></i><span class="cap">60</span></div>
+      <div style="display:flex;flex-direction:column;gap:6px;align-items:center;"><i style="display:block;width:90px;height:90px;background:#005032;"></i><span class="cap">90</span></div>
+      <div style="display:flex;flex-direction:column;gap:6px;align-items:center;"><i style="display:block;width:120px;height:120px;background:#005032;"></i><span class="cap">120</span></div>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(12, minmax(0, 1fr));gap:15px;">
+      <i style="display:block;height:40px;background:#ecece7;"></i><i style="display:block;height:40px;background:#ecece7;"></i><i style="display:block;height:40px;background:#ecece7;"></i><i style="display:block;height:40px;background:#ecece7;"></i><i style="display:block;height:40px;background:#ecece7;"></i><i style="display:block;height:40px;background:#ecece7;"></i><i style="display:block;height:40px;background:#ecece7;"></i><i style="display:block;height:40px;background:#ecece7;"></i><i style="display:block;height:40px;background:#ecece7;"></i><i style="display:block;height:40px;background:#ecece7;"></i><i style="display:block;height:40px;background:#ecece7;"></i><i style="display:block;height:40px;background:#ecece7;"></i>
+    </div>
+    <p class="small" style="max-width:640px;">Breakpoints: desktop ≥1200 · laptop 1025–1199 · tablet 747–1024 · phone ≤746 (gutter 16px, display 3rem, h2 2rem, body 14px). Sections are separated by 120–200px of air, not by background changes.</p>
+  </div>
+
+</div>
+</x-dc>
+</body>
+</html>

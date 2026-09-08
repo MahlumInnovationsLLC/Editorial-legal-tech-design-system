@@ -1,0 +1,173 @@
+/* ============================================================
+   EDITORIAL LEGAL-TECH DESIGN SYSTEM  (Legora-derived structure)
+   tokens.css — drop into any project; everything below is a token.
+   Values were measured from legora.com (Sept 2026), fonts mapped
+   to open alternatives. Swap the brand accent + fonts and it's yours.
+   ============================================================ */
+
+:root {
+  /* ---------- Fluid root size (this is the secret to the site's scale) ----------
+     Everything in rem scales between 13.71px and 16px with the viewport.
+     At 1440px wide the root is ~15.25px. */
+  font-size: clamp(13.714px, 9.9965px + 0.347423vw, 16px);
+
+  /* ---------- Color: neutrals (warm, paper-like) ---------- */
+  --color-ink:            #0d1016;   /* primary text, dark sections */
+  --color-ink-soft:       #343434;
+  --color-near-black:     #0a0a0a;
+  --color-text-muted:     #68655e;   /* body copy on light — warm grey, NOT #666 */
+  --color-text-faint:     #8f8d8a;
+  --color-paper:          #fafaf9;   /* page background */
+  --color-paper-bright:   #fefefc;   /* hero/section bg that reads pure white */
+  --color-paper-warm:     #fbfbf9;
+  --color-sand-050:       #f4f4f0;
+  --color-sand-100:       #f3f2ed;
+  --color-sand-200:       #ecece7;   /* alt section bg (vision, grey bands) */
+  --color-stone-100:      #e6e6e6;   /* secondary button, hairlines on light */
+  --color-stone-200:      #e1dfda;
+  --color-stone-300:      #d0cdc8;   /* dividers */
+  --color-dark-section:   #1c221c;   /* security band — near-black with green cast */
+
+  /* ---------- Color: brand (swap these three for a client) ---------- */
+  --color-brand:          #005032;   /* forest green — primary CTA */
+  --color-brand-deep:     #003d26;   /* hover */
+  --color-brand-deepest:  #00301e;   /* CTA card bg, footer wordmark end-state */
+  --color-brand-tint:     #a1c699;   /* sage — footer wordmark start-state, subtle fills */
+  --color-brand-tint-2:   #ebf5ed;
+  --color-brand-lime:     #d0f289;   /* highlight / active pill */
+  --color-brand-lime-2:   #edfedc;
+
+  /* ---------- Color: editorial accents (used sparingly, one per section) ---------- */
+  --color-accent-orange:  #e68846;
+  --color-accent-mocha:   #967868;
+  --color-accent-sky:     #bdd4f0;
+  --color-accent-slate:   #98a7aa;
+  --color-accent-gold:    #e1d5b6;
+
+  /* ---------- Overlays ---------- */
+  --overlay-ink-25:       rgba(13,16,22,.25);   /* hero video scrim */
+  --overlay-black-40:     rgba(0,0,0,.40);      /* dropdown panel (with blur) */
+  --overlay-black-50:     rgba(0,0,0,.50);
+  --overlay-white-25:     rgba(255,255,255,.25);/* glass pill on dark */
+  --overlay-white-60:     rgba(255,255,255,.60);
+  --overlay-white-96:     rgba(255,255,255,.96);
+  --blur-panel:           blur(20px);
+
+  /* ---------- Typography ----------
+     Original: Aktiv Grotesk VF (UI + headings), Suisse Intl (alt sans),
+     Rhymes Display Thin/Light (big numerals), Domaine Display Narrow Italic
+     (editorial italics), Geist Mono / Fragment Mono (eyebrows/data),
+     Playfair Display italic (quote marks).
+     Open substitutes with close metrics: */
+  --font-sans:    "Schibsted Grotesk", "Aktiv Grotesk", "Suisse Intl", "Helvetica Neue", Arial, sans-serif;
+  --font-display: "Instrument Serif", "Domaine Display Narrow", "Rhymes Display", Georgia, serif;
+  --font-mono:    "Geist Mono", "Fragment Mono", ui-monospace, "SF Mono", Menlo, monospace;
+
+  --weight-regular: 400;
+  --weight-medium:  500;
+  --weight-light:   300;
+
+  /* Type scale — rem so it rides the fluid root. Second value = phone (≤746px). */
+  --text-display:   3.75rem;  /* h1  — phone 3rem   */
+  --text-h2:        2.75rem;  /* h3 in source — phone 2rem */
+  --text-h3:        2.25rem;  /* h4 in source — phone 1.75rem */
+  --text-h4:        1.5rem;   /* h5 — same on phone */
+  --text-lead:      1.5rem;   /* long-form statement paragraphs */
+  --text-body:      1rem;     /* phone 14px */
+  --text-small:     .88rem;   /* nav, buttons, labels — phone 14px */
+  --text-caption:   12px;     /* eyebrows ("Trusted by"), footer legal */
+  --text-stat:      6rem;     /* big numerals, weight 300 */
+
+  --leading-tight:  105%;     /* display + h2 */
+  --leading-snug:   120%;     /* h3, h4 */
+  --leading-body:   140%;     /* all body copy */
+  --leading-flat:   100%;     /* stats, pills */
+
+  --tracking-display: -.04em;
+  --tracking-h2:      -.03em;
+  --tracking-h3:      -.02em;
+  --tracking-h4:      -.01em;
+  --tracking-body:    0;
+
+  /* ---------- Spacing (measured: 5 / 10 / 15 / 24 / 30 / 60 / 90) ---------- */
+  --space-1:   5px;
+  --space-2:   10px;
+  --space-3:   15px;
+  --space-4:   24px;   /* page gutter */
+  --space-5:   30px;   /* card padding, section inner padding */
+  --space-6:   48px;
+  --space-7:   60px;   /* grid gap between major blocks */
+  --space-8:   90px;
+  --space-9:   120px;
+  --space-section: clamp(90px, 12vw, 200px); /* vertical rhythm between sections */
+
+  /* ---------- Layout ---------- */
+  --container-max:   1680px;
+  --container-gutter: 24px;                                  /* 16px on tablet/phone */
+  --container:        min(100vw - 2 * var(--container-gutter), var(--container-max));
+  --nav-height:       72px;
+  --grid-columns:     12;
+  --grid-gap:         15px;   /* tight column gap; blocks use 30/60 */
+
+  /* ---------- Radii ---------- */
+  --radius-pill:   99px;    /* buttons, chips, progress */
+  --radius-panel:  15px;    /* dropdown, CTA card ~16 */
+  --radius-card:   5px;     /* image cards, stat tiles */
+  --radius-media:  2px;     /* photos in grids */
+  --radius-hero-card: 32px; /* large feature cards */
+
+  /* ---------- Borders / hairlines ---------- */
+  --hairline-light: 1px solid var(--color-stone-100);
+  --hairline-dark:  1px solid rgba(255,255,255,.12);
+
+  /* ---------- Controls ---------- */
+  --control-height: 30px;   /* buttons are deliberately compact */
+  --control-pad-x:  15px;
+  --control-pad-y:  5px;
+  --icon-dot:       20px;   /* circular arrow inside pill button */
+
+  /* ---------- Motion (measured from Framer appear + CSS transitions) ---------- */
+  --ease-out-soft:  cubic-bezier(.12,.23,.5,1);     /* every fade-in reveal */
+  --ease-expand:    cubic-bezier(.625,.05,0,1);     /* pill/width expansions */
+  --ease-linear:    linear;
+  --dur-fast:       .3s;   /* opacity hover */
+  --dur-reveal:     .4s;   /* standard appear */
+  --dur-reveal-slow:.6s;   /* hero appear */
+  --dur-expand:     .5s;   /* width/accordion */
+  --stagger:        .1s;   /* between siblings: delays 0.2 / 0.3 / 0.4 / 0.5 */
+  --delay-base:     .2s;
+
+  /* ---------- Breakpoints (for reference; use in media queries) ----------
+     desktop  ≥1200
+     laptop   1025–1199
+     tablet   747–1024
+     phone    ≤746 */
+}
+
+/* Base */
+html { -webkit-font-smoothing: antialiased; }
+body {
+  margin: 0;
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-size: var(--text-body);
+  line-height: var(--leading-body);
+}
+h1,h2,h3,h4 { margin: 0; font-weight: var(--weight-regular); color: var(--color-ink); }
+h1 { font-size: var(--text-display); line-height: var(--leading-tight); letter-spacing: var(--tracking-display); }
+h2 { font-size: var(--text-h2);      line-height: var(--leading-tight); letter-spacing: var(--tracking-h2); }
+h3 { font-size: var(--text-h3);      line-height: var(--leading-snug);  letter-spacing: var(--tracking-h3); }
+h4 { font-size: var(--text-h4);      line-height: var(--leading-snug);  letter-spacing: var(--tracking-h4); }
+p  { margin: 0; color: var(--color-text-muted); }
+.lead    { font-size: var(--text-lead); line-height: var(--leading-snug); letter-spacing: var(--tracking-h4); color: var(--color-ink); }
+.small   { font-size: var(--text-small); }
+.caption { font-size: var(--text-caption); color: var(--color-text-muted); }
+.stat    { font-size: var(--text-stat); font-weight: var(--weight-light); line-height: var(--leading-flat); letter-spacing: -.03em; color: var(--color-ink); }
+
+@media (max-width: 746.98px) {
+  :root { --container-gutter: 16px; --text-display: 3rem; --text-h2: 2rem; --text-h3: 1.75rem; --text-body: 14px; --text-small: 14px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  :root { --dur-fast: 0s; --dur-reveal: 0s; --dur-reveal-slow: 0s; --dur-expand: 0s; }
+}

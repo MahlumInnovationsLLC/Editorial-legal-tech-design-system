@@ -1,0 +1,181 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500&family=Instrument+Serif:ital@0;1&display=swap">
+  <style>
+    :root{font-size:15.25px;}
+    body{margin:0;background:#fafaf9;color:#0d1016;font-family:"Schibsted Grotesk","Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased;}
+    a{color:inherit;text-decoration:none;} a:hover{color:#005032;}
+    .btn{display:inline-flex;align-items:center;gap:10px;height:30px;padding:5px 5px 5px 15px;border-radius:99px;font-size:.88rem;line-height:1;}
+    .dot{width:20px;height:20px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;}
+    .h1{font-size:3.75rem;line-height:105%;letter-spacing:-.04em;font-weight:400;margin:0;}
+    .h2{font-size:2.75rem;line-height:105%;letter-spacing:-.03em;font-weight:400;margin:0;}
+    .h3{font-size:2.25rem;line-height:120%;letter-spacing:-.02em;font-weight:400;margin:0;}
+    .h4{font-size:1.5rem;line-height:120%;letter-spacing:-.01em;font-weight:400;margin:0;}
+    .body{font-size:1rem;line-height:140%;color:#68655e;margin:0;}
+    .small{font-size:.88rem;line-height:140%;color:#68655e;margin:0;}
+    .cap{font-size:12px;line-height:140%;color:#68655e;margin:0;}
+    .stat{font-size:6rem;font-weight:300;line-height:100%;letter-spacing:-.03em;margin:0;}
+    .wm{font-family:"Instrument Serif",Georgia,serif;letter-spacing:.12em;}
+    .logo{height:14px;width:90px;border-radius:2px;background:#c9c7c1;opacity:.8;}
+  </style>
+</helmet>
+<div style="width:1440px;background:#fafaf9;display:flex;flex-direction:column;">
+
+  <!-- NAV (transparent variant, sits over hero) -->
+  <div style="position:relative;height:900px;background:linear-gradient(180deg,#4a4638 0%,#2d2b24 55%,#15140f 100%);color:#fff;display:flex;flex-direction:column;justify-content:space-between;">
+    <div style="height:72px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:0 24px;">
+      <div style="display:flex;gap:30px;font-size:.88rem;"><a href="#">Product</a><a href="#">Solutions</a><a href="#">Security</a><a href="#">Customers</a><a href="#">Company</a></div>
+      <div class="wm" style="font-size:1.35rem;">[WORDMARK]</div>
+      <div style="display:flex;justify-content:flex-end;align-items:center;gap:30px;font-size:.88rem;"><a href="#">Log in</a><a class="btn" href="#" style="background:#005032;color:#fff;">Book a demo<span class="dot" style="background:#fff;"><svg width="10" height="10" viewBox="0 0 10 10" fill="none" stroke="#005032" stroke-width="1.4"><path d="M1 5h8M5.5 1.5 9 5l-3.5 3.5"/></svg></span></a></div>
+    </div>
+    <div style="display:flex;flex-direction:column;align-items:center;gap:24px;padding-bottom:60px;">
+      <p class="h1" style="color:#fff;text-align:center;">[Headline], without limits.</p>
+      <div style="display:flex;align-items:center;gap:15px;">
+        <span style="font-size:1rem;color:#fff;">[One-line value proposition]</span>
+        <a class="btn" href="#" style="background:#005032;color:#fff;">Book a demo<span class="dot" style="background:#fff;"><svg width="10" height="10" viewBox="0 0 10 10" fill="none" stroke="#005032" stroke-width="1.4"><path d="M1 5h8M5.5 1.5 9 5l-3.5 3.5"/></svg></span></a>
+      </div>
+    </div>
+    <span style="position:absolute;right:24px;top:90px;font-size:11px;color:rgba(255,255,255,.5);">100svh · full-bleed muted looping video · 25% ink scrim</span>
+  </div>
+
+  <!-- LOGO BAR -->
+  <div style="height:83px;display:flex;align-items:center;gap:60px;padding:0 24px 0 64px;">
+    <span class="cap">Trusted by</span>
+    <div style="display:flex;justify-content:space-between;flex:1;"><i class="logo"></i><i class="logo"></i><i class="logo"></i><i class="logo"></i><i class="logo"></i><i class="logo"></i><i class="logo"></i><i class="logo"></i></div>
+  </div>
+
+  <!-- INTRO -->
+  <div style="display:flex;flex-direction:column;align-items:center;gap:24px;padding:200px 24px 60px;">
+    <p class="h2">Introducing [the platform]</p>
+    <p class="body">[One-line descriptor of the system]</p>
+  </div>
+
+  <!-- PINNED STAGE (rendered as one frame of the 300vh scroll) -->
+  <div style="position:relative;height:777px;background:linear-gradient(180deg,#30322c,#111411);color:#fff;padding:80px 24px 30px;box-sizing:border-box;display:flex;flex-direction:column;justify-content:space-between;">
+    <div style="display:flex;flex-direction:column;gap:10px;width:480px;">
+      <div style="display:flex;flex-direction:column;gap:10px;padding:20px 25px;border-radius:15px;background:rgba(255,255,255,.25);">
+        <span class="cap" style="color:rgba(255,255,255,.7);">Layer 01</span>
+        <p style="margin:0;font-size:1rem;line-height:140%;">[Paragraph revealed for the active layer as scroll progress crosses its threshold.]</p>
+      </div>
+      <div style="display:flex;align-items:center;gap:10px;padding:10px 15px;border-radius:99px;background:rgba(255,255,255,.25);font-size:.88rem;align-self:flex-start;">Layer 02<span class="dot" style="background:rgba(255,255,255,.3);font-size:12px;">+</span></div>
+      <div style="display:flex;align-items:center;gap:10px;padding:10px 15px;border-radius:99px;background:rgba(255,255,255,.25);font-size:.88rem;align-self:flex-start;">Layer 03<span class="dot" style="background:rgba(255,255,255,.3);font-size:12px;">+</span></div>
+      <div style="display:flex;align-items:center;gap:10px;padding:10px 15px;border-radius:99px;background:rgba(255,255,255,.25);font-size:.88rem;align-self:flex-start;">Layer 04<span class="dot" style="background:rgba(255,255,255,.3);font-size:12px;">+</span></div>
+      <div style="display:flex;align-items:center;gap:10px;padding:10px 15px;border-radius:99px;background:rgba(255,255,255,.25);font-size:.88rem;align-self:flex-start;">Layer 05<span class="dot" style="background:rgba(255,255,255,.3);font-size:12px;">+</span></div>
+      <div style="display:flex;align-items:center;gap:10px;padding:10px 15px;border-radius:99px;background:rgba(255,255,255,.25);font-size:.88rem;align-self:flex-start;">Layer 06<span class="dot" style="background:rgba(255,255,255,.3);font-size:12px;">+</span></div>
+      <div style="display:flex;align-items:center;gap:10px;padding:10px 15px;border-radius:99px;background:rgba(255,255,255,.25);font-size:.88rem;align-self:flex-start;">Layer 07<span class="dot" style="background:rgba(255,255,255,.3);font-size:12px;">+</span></div>
+    </div>
+    <div style="display:flex;align-items:center;gap:6px;height:16px;width:112px;padding:0 8px;border-radius:99px;background:rgba(255,255,255,.25);box-sizing:border-box;"><i style="width:40px;height:4px;border-radius:99px;background:#fff;"></i><i style="width:4px;height:4px;border-radius:50%;background:rgba(255,255,255,.5);"></i><i style="width:4px;height:4px;border-radius:50%;background:rgba(255,255,255,.5);"></i></div>
+    <span style="position:absolute;right:24px;top:90px;font-size:11px;color:rgba(255,255,255,.5);">sticky 100vh stage inside a 300vh track · dark video/render behind</span>
+  </div>
+  <div style="display:flex;justify-content:space-between;align-items:center;padding:30px 24px;">
+    <p class="body" style="max-width:420px;">[Closing statement for the pinned section.]</p>
+    <a class="btn" href="#" style="background:#e6e6e6;color:#0d1016;">Explore the platform<span class="dot"><svg width="10" height="10" viewBox="0 0 10 10" fill="none" stroke="#0d1016" stroke-width="1.4"><path d="M1 5h8M5.5 1.5 9 5l-3.5 3.5"/></svg></span></a>
+  </div>
+
+  <!-- 4-UP CARDS -->
+  <div style="display:flex;flex-direction:column;gap:60px;padding:200px 24px 30px;">
+    <div style="display:flex;flex-direction:column;gap:30px;max-width:480px;">
+      <p class="h2">Our latest [work]</p>
+      <p class="body">[Four lines of context under the headline. Keep it under 55 characters per line and let it breathe.]</p>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(4, minmax(0, 1fr));gap:30px;">
+      <div style="display:flex;flex-direction:column;gap:15px;"><div style="aspect-ratio:4/5;border-radius:5px;background:linear-gradient(160deg,#ebeae5,#cfcdc6);"></div><p class="h4" style="font-size:1.05rem;">[Item one]</p><p class="small">[Two or three lines describing the item.]</p></div>
+      <div style="display:flex;flex-direction:column;gap:15px;"><div style="aspect-ratio:4/5;border-radius:5px;background:linear-gradient(160deg,#e4e7ec,#bdd4f0);"></div><p class="h4" style="font-size:1.05rem;">[Item two]</p><p class="small">[Two or three lines describing the item.]</p></div>
+      <div style="display:flex;flex-direction:column;gap:15px;"><div style="aspect-ratio:4/5;border-radius:5px;background:linear-gradient(160deg,#e8e6df,#d9d6cf);"></div><p class="h4" style="font-size:1.05rem;">[Item three]</p><p class="small">[Two or three lines describing the item.]</p></div>
+      <div style="display:flex;flex-direction:column;gap:15px;"><div style="aspect-ratio:4/5;border-radius:5px;background:linear-gradient(160deg,#eeece6,#e1d5b6);"></div><p class="h4" style="font-size:1.05rem;">[Item four]</p><p class="small">[Two or three lines describing the item.]</p></div>
+    </div>
+  </div>
+
+  <!-- CAROUSEL -->
+  <div style="display:flex;flex-direction:column;align-items:center;gap:60px;padding:200px 0 30px;">
+    <div style="display:flex;flex-direction:column;align-items:center;gap:24px;"><p class="h2" style="text-align:center;">Every team.<br>Every practice.</p><p class="body" style="text-align:center;max-width:460px;">[One or two lines about breadth.]</p></div>
+    <div style="display:flex;align-items:center;justify-content:space-between;width:1392px;">
+      <a href="#" style="display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:50%;border:1px solid #d0cdc8;"><svg width="10" height="10" viewBox="0 0 10 10" fill="none" stroke="#0d1016" stroke-width="1.2"><path d="M9 5H1M4.5 1.5 1 5l3.5 3.5"/></svg></a>
+      <div style="display:flex;align-items:center;gap:6px;height:16px;padding:0 8px;border-radius:99px;background:#e6e6e6;"><i style="width:4px;height:4px;border-radius:50%;background:#b5b3ae;"></i><i style="width:4px;height:4px;border-radius:50%;background:#b5b3ae;"></i><i style="width:22px;height:4px;border-radius:99px;background:#0d1016;"></i><i style="width:4px;height:4px;border-radius:50%;background:#b5b3ae;"></i><i style="width:4px;height:4px;border-radius:50%;background:#b5b3ae;"></i></div>
+      <a href="#" style="display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;border-radius:50%;border:1px solid #d0cdc8;"><svg width="10" height="10" viewBox="0 0 10 10" fill="none" stroke="#0d1016" stroke-width="1.2"><path d="M1 5h8M5.5 1.5 9 5l-3.5 3.5"/></svg></a>
+    </div>
+    <div style="display:flex;align-items:flex-start;justify-content:center;gap:60px;width:1440px;overflow:hidden;">
+      <div style="position:relative;width:222px;height:278px;background:#d9d6cf;flex:none;"><span style="position:absolute;left:0;right:0;top:20px;text-align:center;color:#fff;font-size:.88rem;">[Slide]</span></div>
+      <div style="position:relative;width:222px;height:278px;background:#cfcdc6;flex:none;"><span style="position:absolute;left:0;right:0;top:20px;text-align:center;color:#fff;font-size:.88rem;">[Slide]</span></div>
+      <div style="position:relative;width:414px;height:520px;background:#b8b5ad;flex:none;"><span style="position:absolute;left:0;right:0;top:20px;text-align:center;color:#fff;font-size:.88rem;">[Active slide · 1.4× portrait]</span></div>
+      <div style="position:relative;width:222px;height:278px;background:#cfcdc6;flex:none;"><span style="position:absolute;left:0;right:0;top:20px;text-align:center;color:#fff;font-size:.88rem;">[Slide]</span></div>
+      <div style="position:relative;width:222px;height:278px;background:#d9d6cf;flex:none;"><span style="position:absolute;left:0;right:0;top:20px;text-align:center;color:#fff;font-size:.88rem;">[Slide]</span></div>
+    </div>
+  </div>
+
+  <!-- VIDEO BAND + STATS -->
+  <div style="height:640px;background:linear-gradient(180deg,#7d7c74,#4b4a43);display:flex;align-items:flex-start;justify-content:flex-end;padding:24px;box-sizing:border-box;"><span style="font-size:11px;color:rgba(255,255,255,.6);">100vh full-bleed video, no text</span></div>
+  <div style="display:grid;grid-template-columns:repeat(2, minmax(0, 1fr));gap:60px;padding:60px 24px 200px;">
+    <div style="display:flex;flex-direction:column;gap:24px;"><p class="h4">[Lead paragraph in 1.5rem ink. Two sentences that frame the numbers on the right.]</p><p class="h4">[Second lead paragraph.]</p></div>
+    <div style="display:flex;flex-direction:column;">
+      <div style="border-top:1px solid #d0cdc8;padding:24px 0 60px;display:flex;justify-content:space-between;gap:30px;"><p class="stat">68%</p><p class="cap" style="max-width:220px;">[what the number measures]</p></div>
+      <div style="border-top:1px solid #d0cdc8;padding:24px 0 60px;display:flex;justify-content:space-between;gap:30px;"><p class="stat">4.2hrs</p><p class="cap" style="max-width:220px;">[what the number measures]</p></div>
+      <div style="border-top:1px solid #d0cdc8;padding:24px 0 60px;display:flex;justify-content:space-between;gap:30px;"><p class="stat">$2.0m</p><p class="cap" style="max-width:220px;">[what the number measures]</p></div>
+    </div>
+  </div>
+
+  <!-- SAND BAND -->
+  <div style="background:#ecece7;padding:30px 24px;display:grid;grid-template-columns:repeat(2, minmax(0, 1fr));gap:60px;">
+    <div style="display:flex;flex-direction:column;justify-content:space-between;gap:200px;">
+      <p class="h2">Our vision</p>
+      <div style="display:flex;flex-direction:column;gap:12px;width:270px;"><div style="aspect-ratio:3/4;background:linear-gradient(160deg,#d9d6cf,#b8b5ad);"></div><p class="small" style="color:#0d1016;">[Name]</p><p class="small" style="margin-top:-8px;">[Role]</p></div>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:60px;">
+      <div style="display:grid;grid-template-columns:repeat(2, minmax(0, 1fr));gap:30px;"><p class="body">[Paragraph one. Four to six lines.]</p><p class="body">[Paragraph two. Four to six lines.]</p></div>
+      <div style="aspect-ratio:4/3;background:linear-gradient(160deg,#e3e1da,#c9c7c1);"></div>
+    </div>
+  </div>
+
+  <!-- DARK BAND -->
+  <div style="background:#1c221c;color:#fff;padding:120px 24px 24px;display:flex;flex-direction:column;gap:120px;">
+    <div style="display:flex;flex-direction:column;gap:30px;max-width:560px;">
+      <p class="h3" style="color:#fff;">[Statement about trust and compliance.]<br><span style="color:rgba(255,255,255,.5);">↳ Read more</span></p>
+      <p class="cap" style="color:rgba(255,255,255,.7);">[One short line of proof points.]</p>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(5, minmax(0, 1fr));border:1px solid rgba(255,255,255,.12);">
+      <div style="padding:30px;border-right:1px solid rgba(255,255,255,.12);min-height:230px;display:flex;flex-direction:column;gap:6px;"><span style="font-size:.88rem;">[Cert]</span><span style="font-size:12px;color:rgba(255,255,255,.7);">[Two lines.]</span><span style="margin-top:auto;width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.6);"></span></div>
+      <div style="padding:30px;border-right:1px solid rgba(255,255,255,.12);display:flex;flex-direction:column;gap:6px;"><span style="font-size:.88rem;">[Cert]</span><span style="font-size:12px;color:rgba(255,255,255,.7);">[Two lines.]</span><span style="margin-top:auto;width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.6);"></span></div>
+      <div style="padding:30px;border-right:1px solid rgba(255,255,255,.12);display:flex;flex-direction:column;gap:6px;"><span style="font-size:.88rem;">[Cert]</span><span style="font-size:12px;color:rgba(255,255,255,.7);">[Two lines.]</span><span style="margin-top:auto;width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.6);"></span></div>
+      <div style="padding:30px;border-right:1px solid rgba(255,255,255,.12);display:flex;flex-direction:column;gap:6px;"><span style="font-size:.88rem;">[Cert]</span><span style="font-size:12px;color:rgba(255,255,255,.7);">[Two lines.]</span><span style="margin-top:auto;width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.6);"></span></div>
+      <div style="padding:30px;display:flex;flex-direction:column;gap:6px;"><span style="font-size:.88rem;">[Cert]</span><span style="font-size:12px;color:rgba(255,255,255,.7);">[Two lines.]</span><span style="margin-top:auto;width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.6);"></span></div>
+    </div>
+  </div>
+
+  <!-- CTA CARD -->
+  <div style="display:flex;justify-content:center;padding:200px 24px;">
+    <div style="display:grid;grid-template-columns:62fr 38fr;width:1090px;min-height:480px;border-radius:16px;background:#00301e;color:#fff;overflow:hidden;">
+      <div style="display:flex;flex-direction:column;justify-content:space-between;padding:30px;">
+        <div style="display:flex;flex-direction:column;gap:24px;max-width:420px;"><p class="h3" style="color:#fff;">[See how it works through a live demo.]</p><p style="margin:0;font-size:.88rem;line-height:140%;color:rgba(255,255,255,.8);">[Three short lines of supporting copy.]</p></div>
+        <a class="btn" href="#" style="background:#e6e6e6;color:#0d1016;align-self:flex-start;">Book a demo<span class="dot"><svg width="10" height="10" viewBox="0 0 10 10" fill="none" stroke="#0d1016" stroke-width="1.4"><path d="M1 5h8M5.5 1.5 9 5l-3.5 3.5"/></svg></span></a>
+      </div>
+      <div style="margin:15px 15px 15px 0;background:#fff;border-radius:4px;display:flex;align-items:center;justify-content:center;"><span class="cap">[illustration]</span></div>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <div style="display:flex;flex-direction:column;gap:120px;padding:60px 24px 24px;">
+    <div style="display:grid;grid-template-columns:repeat(4, minmax(0, 1fr));gap:30px;">
+      <div style="display:flex;flex-direction:column;gap:12px;"><span class="cap">Product</span><a href="#" style="font-size:.88rem;">[Link]</a><a href="#" style="font-size:.88rem;">[Link]</a><a href="#" style="font-size:.88rem;">[Link]</a><a href="#" style="font-size:.88rem;">[Link]</a><a href="#" style="font-size:.88rem;">[Link]</a></div>
+      <div style="display:flex;flex-direction:column;gap:12px;"><span class="cap">Solutions</span><a href="#" style="font-size:.88rem;">[Link]</a><a href="#" style="font-size:.88rem;">[Link]</a><a href="#" style="font-size:.88rem;">[Link]</a><a href="#" style="font-size:.88rem;">[Link]</a></div>
+      <div style="display:flex;flex-direction:column;gap:12px;"><span class="cap">Certified</span><a href="#" style="font-size:.88rem;">[Link]</a><a href="#" style="font-size:.88rem;">[Link]</a><a href="#" style="font-size:.88rem;">[Link]</a></div>
+      <div style="display:flex;flex-direction:column;gap:12px;"><span class="cap">Company</span><a href="#" style="font-size:.88rem;">[Link]</a><a href="#" style="font-size:.88rem;">[Link]</a><a href="#" style="font-size:.88rem;">[Link]</a><a href="#" style="font-size:.88rem;">[Link]</a></div>
+    </div>
+    <div class="wm" style="text-align:center;font-size:9rem;line-height:1;color:#a1c699;">[WORDMARK]</div>
+    <div style="display:flex;justify-content:space-between;align-items:center;font-size:.88rem;">
+      <div style="display:flex;gap:15px;"><a href="#">Terms</a><a href="#">Privacy</a><a href="#">Cookies</a><a href="#">Security</a></div>
+      <div style="display:flex;gap:15px;"><a href="#">News</a><a href="#">Articles</a></div>
+      <div style="display:flex;gap:15px;"><a href="#">X</a><a href="#">LinkedIn</a><a href="#">YouTube</a></div>
+      <span class="small">© [Year] [Company]. All rights reserved.</span>
+    </div>
+  </div>
+</div>
+</x-dc>
+</body>
+</html>

@@ -1,0 +1,11 @@
+{
+  "artboards": [
+    { "file": "Main.dc.html", "title": "System sheet", "x": 0, "y": 0, "w": 1440, "h": 3300, "print": "flow" },
+    { "file": "PageTemplate.dc.html", "title": "Home page template", "x": 1560, "y": 0, "w": 1440, "h": 7000, "print": "flow" }
+  ],
+  "annotations": [
+    { "id": "how-to-use", "x": 0, "y": -200, "w": 520, "text": "Editorial legal-tech system\nStructure measured from a reference site; brand, copy, imagery and licensed fonts removed. Swap --color-brand, the fonts and the wordmark. Full tokens in tokens.css, rules in DESIGN-SYSTEM.md." },
+    { "id": "template-note", "x": 1560, "y": -200, "w": 520, "text": "Home page anatomy in order: hero (100svh video) → logo bar → intro → pinned 300vh stage → 4-up cards → center carousel → video band + stats → sand band → dark band → CTA card → footer. Bracketed text is placeholder." }
+  ],
+  "launch": { "view": "canvas" }
+}
